@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Bootstrap demo</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+    />
+    <style>
+      section {
+        scroll-margin-top: 50px;
+      }
+      .card-img-fix {
+        height: 500px;
+        width: 100%;
+        object-fit: cover;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- NAVBAR START-->
+    <nav
+      class="navbar navbar-expand-lg bg-white border border-bottom fixed-top" style="background-color: #dadada;"
+    >
+      <div class="container">
+        <h4>My Portofolio</h4>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="#Hero">Me</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#AboutMe">About Me</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#Project">Project</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#Contact">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <!-- NAVBAR END -->
+
+    <!-- SECTION HERO START -->
+    <section
+      id="Hero"
+      class="p-5 text-center"
+      style="background-color: #dee2e6"
+    >
+      <div class="container">
+        <div class="d-md-flex flex-column align-items-center mt-5">
+          <img
+            src="img/Rifat.jpg"
+            class="img-fluid"
+            style="height: 400px; border-radius: 25%"
+            alt=""
+          />
+          <div class="col-lg-6 mx-auto mt-4">
+            <h1 class="fw-bold">Rifat Ali Nurjaman</h1>
+            <h4 class="mb-1x">
+              Mahasiswa | Graphic Designer Enthusiast | History & Geographic
+              Wizard | Game Developer | Web Developer
+              Learning
+            </h4>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- SECTION HERO END -->
+
+    <!-- SECTION ABOUT START -->
+    <section id="AboutMe" class="p-5 text-center">
+      <div class="container">
+        <h1 class="fw-bold text-center mt-2">About Me</h1>
+        <div class="row d-md-flex flex-column">
+          <h5 class="mb-4x mt-4 col-lg-11 mx-auto lign-items-center">
+            Saya Rifat Ali Nurjaman, Saya adalah mahasiswa Universitas Pendidikan Indonesia (UPI) 
+            pada Program Studi Pendidikan Sistem dan Teknologi Informasi. 
+            Sebagai bagian dari program studi yang menggabungkan bidang teknologi dan pendidikan, 
+            saya memiliki minat yang kuat dalam pengembangan keterampilan di bidang sistem informasi, teknologi digital, serta penerapannya dalam dunia pendidikan.
+             <br /><br />
+            Saya berkomitmen untuk terus belajar, beradaptasi dengan perkembangan teknologi, dan menghasilkan karya yang bermanfaat, baik dalam bentuk sistem informasi maupun media pembelajaran digital. 
+            Ke depannya, saya berharap dapat berkontribusi dalam pengembangan teknologi pendidikan di lingkungan sekolah, institusi, atau dunia industri.
+          </h5>
+        </div>
+      </div>
+    </section>
+    <!-- SECTION ABOUT END -->
+
+    <!-- SECTION PRODUCT START -->
+    <section id="Project" class="p-4" style="background-color: #dee2e6">
+      <div class="container">
+        <h1 class="fw-bold text-center mt-4 mb-5">Project</h1>
+        <div class="row row-cols-1 row-cols-md-3 g-4">
+          <div class="col">
+            <div class="card h-100">
+              <img src="img/Vacuum Cleaner.jpg" class="card-img-top" alt="..." />
+              <div class="card-body">
+                <h5 class="card-title">Vacuum Cleaner elektronik</h5>
+                <p class="card-text">
+                  Vacuum cleaner elektronik yang dirakit sendiri ini merupakan perangkat 
+                  pembersih debu yang bekerja dengan memanfaatkan motor listrik sebagai 
+                  sumber daya utama untuk menghasilkan hisapan udara. 
+                  Sistem ini terdiri dari beberapa komponen utama, yaitu motor penggerak (blower),
+                   selang penyedot, wadah penampung debu, dan filter.
+                  <br /><br />
+                  Dengan memanfaatkan komponen elektronik sederhana dan prinsip hisap dari blower,
+                   vacuum cleaner hasil rakitan ini mampu bekerja secara efektif untuk membersihkan 
+                   debu pada area kecil seperti meja, sudut ruangan, atau interior kendaraan.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="card h-100">
+              <img src="img/Sistem Kerja Mesin ATM.jpg" class="card-img-top" alt="..." />
+              <div class="card-body">
+                <h5 class="card-title">Sistem Simulasi Kerja Mesin ATM</h5>
+                <p class="card-text">
+                  Sistem simulasi kerja mesin ATM adalah sebuah program yang menirukan proses transaksi pada ATM sebenarnya. 
+                  Pada sistem ini, pengguna memulai dengan memasukkan nomor rekening atau data kartu,
+                   lalu memasukkan PIN sebagai proses identifikasi dan keamanan. 
+                   Jika data yang dimasukkan sesuai dengan database, 
+                   sistem akan menampilkan menu utama berisi pilihan transaksi seperti cek saldo,
+                   tarik tunai, transfer, atau mengganti PIN.
+                   <br>
+                   <br>Ketika pengguna memilih salah satu menu, 
+                     sistem akan memproses perintah tersebut berdasarkan data yang tersimpan.
+                     Misalnya, saat melakukan penarikan saldo, sistem akan memeriksa apakah saldo mencukupi.
+                     Jika memenuhi syarat, sistem memperbarui jumlah saldo dalam database dan menampilkan 
+                     konfirmasi transaksi kepada pengguna.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="card h-100">
+              <img src="img/Cover.jpg" class="card-img-top" alt="..." />
+              <div class="card-body">
+                <h5 class="card-title">
+                  Film Pendek "Transformasi Pendidikan"
+                </h5>
+                <p class="card-text">
+                  Film Pendek Kurikulum Merdeka ini adalah proyek naratif
+                  berdurasi 5 menit yang berfokus pada visualisasi transformasi
+                  pendidikan dari sudut pandang mahasiswa Psti kelas 2B.
+                  (Kelompok Saya)
+                  <br />
+                  <br />
+                  Melalui berbagai adegan, film ini memberikan pesan bahwa teknologi bukanlah pengganti guru, 
+                  melainkan alat pendukung yang dapat meningkatkan kualitas pembelajaran. 
+                  Guru tetap menjadi pengarah, pembimbing, dan motivator, 
+                  sementara teknologi menjadi sarana untuk memperkaya pengalaman belajar.
+                  Film ini juga mengajak penonton untuk memahami bahwa transformasi pendidikan bukan hanya soal penggunaan perangkat teknologi,
+                   tetapi juga perubahan pola pikir menuju pembelajaran yang lebih terbuka, inovatif, dan kolaboratif.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="col"></div>
+        </div>
+      </div>
+    </section>
+    <!-- SECTION PRODUCT END -->
+
+    <!-- SECTION CONTACT US START -->
+    <section id="Contact" class="pb-5" style="background-color:rgb(176, 194, 194)">
+      <div class="container">
+        <h1 class="fw-bold text-center pt-5 pb-3">Contact</h1>
+        <div class="row g-4">
+          <div class="col-md-6">
+            <form action="#" method="POST">
+              <div class="mb-3">
+                <label for="exampleFormControlInput1" class="form-label"
+                  >Nama</label
+                >
+                <input
+                  type="text"
+                  class="form-control"
+                  id="exampleFormControlInput1" 
+                  placeholder="Masukkan Nama Anda"
+                  required
+                />
+              </div>
+              <div class="mb-3">
+                <label for="exampleFormControlInput1" class="form-label"
+                  >Email address</label
+                >
+                <input
+                  type="email"
+                  class="form-control"
+                  id="exampleFormControlInput1"
+                  placeholder="name@example.com"
+                  required
+                />
+              </div>
+              <div class="mb-3">
+                <label for="exampleFormControlTextarea1" class="form-label"
+                  >Komentar</label
+                >
+                <textarea
+                  class="form-control"
+                  id="exampleFormControlTextarea1"
+                  rows="3"
+                  required
+                ></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary">Submit</button>
+            </form>
+          </div>
+          <div class="col-md">
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/hv-tflI7pM4?si=gw5JE9KPLFQKG0MK" 
+            title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; 
+            gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- SECTION CONTACT US END -->
+
+    <!-- FOOTER START -->
+    <footer class="p-5 text-center">
+      <div>
+        <i class="h4 bi bi-instagram"></i>
+        <i class="h4 bi bi-facebook"></i>
+        <i class="h4 bi bi-linkedin"></i>
+        <i class="h4 bi bi-github"></i>
+      </div>
+      <p>Copyright &copy; CyberBoy Script</p>
+    </footer>
+    <!-- FOOTER END  -->
+    <script src="js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
+n 
